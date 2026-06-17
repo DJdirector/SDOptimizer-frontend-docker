@@ -1,0 +1,33 @@
+# Dependencies — reinstalled inside the builder
+node_modules
+
+# Vite output — rebuilt inside the builder
+dist
+
+# Local env files — never bake secrets into the image
+.env
+.env.local
+.env.*.local
+
+# VCS
+.git
+.gitignore
+
+# Editor / OS noise
+.vscode
+.idea
+*.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Docker files themselves
+Dockerfile
+.dockerignore
+nginx.conf
+
+# Dev / CI artifacts
+coverage
+.eslintcache
