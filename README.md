@@ -31,6 +31,6 @@ The application will be available at http://localhost. Make sure the SDOptimizer
 
 This is a containerized distribution of the frontend created by:
 
-- Natalia Andrea García Ríos ([@natandreli](https://github.com/natandreli))
+    Natalia Andrea García Ríos ([@natandreli](https://github.com/natandreli))
 
 Note: This repository only maintains the container deployment configuration. All application credit belongs to the original author.
